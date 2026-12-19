@@ -51,9 +51,9 @@ def display_banner():
 
     author_info = Text.assemble(
         ("Made by ", "white"),
-        ("Amirprx3", "bold bright_magenta"),
+        ("S1L3NT_3XPL01T", "bold bright_magenta"),
         ("\nGitHub: ", "white"),
-        ("https://github.com/Amirprx3", "cyan link https://github.com/Amirprx3"),
+        ("https://github.com/S1L3NT3XPL01T", "cyan link https://github.com/S1L3NT3XPL01T"),
         ("\nAn advanced tool for exploring the world of photos", "dim yellow")
     )
 
