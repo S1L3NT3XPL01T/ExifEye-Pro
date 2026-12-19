@@ -47,7 +47,7 @@ ExifEye Pro is a powerful command-line tool for extracting, analyzing, and manag
 
 ```bash
 # Clone the repository
-git clone https://github.com/Amirprx3/ExifEye.git
+git clone https://github.com/S1L3NT3XPL01T/ExifEye.git
 cd ExifEye
 
 # Install dependencies
@@ -326,8 +326,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Amirprx3**
-- GitHub: [@Amirprx3](https://github.com/Amirprx3)
+**S1L3NT3XPL01T**
+- GitHub: [@S1L3NT3XPL01T](https://github.com/S1L3NT3XPL01T)
 
 ---
 
@@ -353,4 +353,4 @@ If you find this tool useful, please consider giving it a star! ⭐
 
 ---
 
-**Made with by Amirprx3**
+**Made with by S1L3NT3XPL01T**
